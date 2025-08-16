@@ -1,0 +1,58 @@
+/* 
+BEGIN PROGRAM
+
+DEFINE constant INPUT_FILE as "CSC450_CT5_mod5.txt"
+DEFINE constant REVERSE_FILE as "CSC450_CT5_mod5-reverse.txt"
+
+FUNCTION reverseFILEContent(originalFile, newFile)
+    OPEN originalFile for reading as inputFile
+    IF inputFile failed to open THEN
+        PRINT error message
+        RETURN
+    ENDIF
+
+    OPEN newFile for writing (overwrite mode) as outputFile
+    IF outputFile failed to open THEN
+        PRINT error message
+        CLOSE inputFile
+        RETURN
+    ENDIF
+
+    FOR each line in inputFile DO
+        REVERSE the characters in the line
+        WRITE the reversed line to outputFile followed by newline
+    ENDFOR
+
+    CLOSE inputFile
+    CLOSE outputFile
+END FUNCTION
+
+MAIN FUNCTION
+    TRY
+        DECLARE userInput as string
+
+        PROMPT user for input: "Enter text to add to the file: CSC450_CT5_mod5.txt"
+        READ full line from user into userInput
+
+        OPEN INPUT_FILE in append mode as outFile
+        IF outFile failed to open THEN
+            PRINT error message
+            RETURN error code
+        ENDIF
+
+        WRITE userInput followed by newline to outFile
+        CLOSE outFile
+
+        CALL reverseFILEContent(INPUT_FILE, REVERSE_FILE)
+
+        PRINT success message: "Content appended and reversed successfully"
+    CATCH any exceptions AS e
+        PRINT error message with exception details
+        RETURN error code
+    ENDTRY
+
+    RETURN success code
+END MAIN
+
+END PROGRAM
+*/
