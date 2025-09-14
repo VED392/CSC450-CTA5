@@ -6,3 +6,5 @@ If these first three lines are deleted, then your program is not functioning as 
 This is an example of a text
 new
 this is an example of a text
+This is an example text
+this is an example of a text

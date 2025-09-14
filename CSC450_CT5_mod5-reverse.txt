@@ -1,8 +1,10 @@
-.elif txet siht ot atad ruoy dneppa ot erus eb esaelP
+esaelP eb erus ot dneppa ruoy atad ot siht txet .elif
 
-.detcepxe sa gninoitcnuf ton si margorp ruoy neht ,deteled era senil eerht tsrif eseht fI
+fI eseht tsrif eerht senil era ,deteled neht ruoy margorp si ton gninoitcnuf sa .detcepxe
 
 
-txet a fo elpmaxe na si sihT
+sihT si na elpmaxe fo a txet
 wen
-txet a fo elpmaxe na si siht
+siht si na elpmaxe fo a txet
+sihT si na elpmaxe txet
+siht si na elpmaxe fo a txet

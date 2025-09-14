@@ -1,4 +1,4 @@
-/* 
+/*
 BEGIN PROGRAM
 
 DEFINE constant INPUT_FILE as "CSC450_CT5_mod5.txt"
